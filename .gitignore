@@ -1,0 +1,20 @@
+# Pliki tworzone podczas kompilacji.
+**/bin/
+**/obj/
+TestResults/
+**/TestResults/
+
+# Lokalne ustawienia środowiska.
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Pliki systemowe i tymczasowe.
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

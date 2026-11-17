@@ -1,6 +1,6 @@
 # Programowanie obiektowe w C# - laboratorium 90 minut
 
-Gotowy, prosty **Dziennik ocen** do zajęć: klasa i obiekty, kolekcje, wyjątki, wyrażenie lambda, LINQ oraz testy MSTest. Repozytorium zawiera pełny kod końcowy zgodny z instrukcją PDF. Nie musisz tworzyć projektów ani przepisywać konfiguracji.
+Gotowy, prosty **Dziennik ocen dla .NET 10.0 LTS** do zajęć: klasa i obiekty, kolekcje, wyjątki, wyrażenie lambda, LINQ oraz testy MSTest. Repozytorium zawiera pełny kod końcowy zgodny z instrukcją PDF. Nie musisz tworzyć projektów ani przepisywać konfiguracji.
 
 ## Szybki start dla studenta
 
@@ -23,10 +23,10 @@ Jeśli korzystasz z tego repozytorium, pomiń ręczne tworzenie projektów opisa
 
 - Visual Studio 2026 w aktualnej wersji stabilnej; wariant materiału: **18.12.0**.
 - Zainstalowany składnik **.NET desktop development / Programowanie aplikacji klasycznych dla platformy .NET**.
-- **.NET 11 SDK**. Plik `global.json` dopuszcza nowsze stabilne wydania SDK z rodziny 11.
+- **.NET 10 SDK (LTS)**. Plik `global.json` wybiera SDK 10.0.100 lub nowszy stabilny SDK z rodziny 10.0. Możesz zainstalować aktualne wydanie z [oficjalnej strony .NET 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 - Dostęp do NuGet przy pierwszym przywróceniu zależności. Projekt testowy używa **MSTest.Sdk 4.5.3**; potrzebne składniki zostaną pobrane automatycznie.
 
-Stan wersji w materiale: **16 listopada 2026 r.** Prosta składnia przykładów nie wymaga funkcji Preview.
+Stan wersji w materiale: **17 listopada 2026 r.** Prosta składnia przykładów nie wymaga funkcji Preview.
 
 ## Gdzie jest kod?
 
@@ -72,13 +72,11 @@ W zależności od ustawień systemu średnia może być pokazana jako `3.00`.
 
 | Problem | Rozwiązanie |
 | --- | --- |
-| Brak zgodnego SDK | Zainstaluj .NET 11 SDK i zaktualizuj Visual Studio. Sam runtime nie wystarcza. |
+| Brak zgodnego SDK | Zainstaluj .NET 10 SDK i zaktualizuj Visual Studio. Sam runtime nie wystarcza. |
 | Konsola uruchamia projekt testowy | Ustaw `LabObiektowe` jako projekt startowy. Testy uruchamiaj w Test Explorer. |
 | Test Explorer nie pokazuje testów | Poczekaj na przywrócenie NuGet, zapisz pliki i wybierz Build Solution. |
 | Kod nie widzi `ThrowsExactly` | Zachowaj gotowy plik projektu testowego. Nie dodawaj pakietów z dawnych poradników. |
 | Debugger zatrzymuje się na `throw` | Uruchom konsolę przez Ctrl+F5. Zatrzymanie na rzucanym wyjątku może zależeć od ustawień debuggera. |
-
-Jeżeli prowadzący ustali pracę na **.NET 10 LTS**, zmień `net11.0` na `net10.0` w obu plikach `.csproj` oraz `11.0.100` na `10.0.100` w `global.json`. Reszta kodu pozostaje taka sama.
 
 ## Dla osób używających terminala
 
@@ -99,4 +97,4 @@ Druga komenda uruchamia projekt testowy przez runner dołączony do MSTest.Sdk. 
 - [Wyrażenia lambda - Paweł Łukasiewicz](https://www.plukasiewicz.net/Artykuly/Wyrazenia_lambda)
 - [Kolekcje - Paweł Łukasiewicz](https://www.plukasiewicz.net/Csharp_dla_zaawansowanych/Kolekcje)
 
-Aktualna konfiguracja: [MSTest.Sdk](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-mstest-sdk), [asercje MSTest](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-mstest-writing-tests-assertions), [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet/latest). Pełna lista źródeł znajduje się na końcu PDF.
+Aktualna konfiguracja: [MSTest.Sdk](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-mstest-sdk), [asercje MSTest](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-mstest-writing-tests-assertions), [.NET 10.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Pełna lista źródeł znajduje się na końcu PDF.

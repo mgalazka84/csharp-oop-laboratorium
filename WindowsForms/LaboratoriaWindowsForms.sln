@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinFormsStart", "WinFormsStart\WinFormsStart.csproj", "{94DB1293-7999-50FF-9D32-0CB4C858FC4D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KalkulatorWinForms", "KalkulatorWinForms\KalkulatorWinForms.csproj", "{618219EB-7F84-5174-B07E-96304A6CFA3C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DziennikOcen", "DziennikOcen\DziennikOcen.csproj", "{F90C8192-11E1-54C6-B0A5-3B45A5770635}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94DB1293-7999-50FF-9D32-0CB4C858FC4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94DB1293-7999-50FF-9D32-0CB4C858FC4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94DB1293-7999-50FF-9D32-0CB4C858FC4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94DB1293-7999-50FF-9D32-0CB4C858FC4D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{618219EB-7F84-5174-B07E-96304A6CFA3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{618219EB-7F84-5174-B07E-96304A6CFA3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{618219EB-7F84-5174-B07E-96304A6CFA3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{618219EB-7F84-5174-B07E-96304A6CFA3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F90C8192-11E1-54C6-B0A5-3B45A5770635}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F90C8192-11E1-54C6-B0A5-3B45A5770635}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F90C8192-11E1-54C6-B0A5-3B45A5770635}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F90C8192-11E1-54C6-B0A5-3B45A5770635}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

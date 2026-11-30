@@ -2,6 +2,18 @@
 
 Gotowy, prosty **Dziennik ocen dla .NET 10.0 LTS** do zajęć: klasa i obiekty, kolekcje, wyjątki, wyrażenie lambda, LINQ oraz testy MSTest. Repozytorium zawiera pełny kod końcowy zgodny z instrukcją PDF. Nie musisz tworzyć projektów ani przepisywać konfiguracji.
 
+## Laboratoria Windows Forms
+
+Otwórz [WindowsForms/LaboratoriaWindowsForms.sln](WindowsForms/LaboratoriaWindowsForms.sln) w Visual Studio na Windows z pakietem **.NET desktop development** i SDK **.NET 10**. Po rozpakowaniu repozytorium wybierz projekt, kliknij **Set as Startup Project** i uruchom go klawiszami **Ctrl+F5**.
+
+| Projekt | Zawartość |
+| --- | --- |
+| [WinFormsStart](WindowsForms/WinFormsStart) | Pierwsze okno, powitanie po wpisaniu imienia i licznik kliknięć z zerowaniem. |
+| [KalkulatorWinForms](WindowsForms/KalkulatorWinForms) | Klawiatura ekranowa, cztery działania, przecinek dziesiętny, czyszczenie i usuwanie ostatniego znaku. |
+| [DziennikOcen](WindowsForms/DziennikOcen) | Tabela studentów, dialogi dodawania danych, lista ocen i średnia dla wybranego studenta. |
+
+Zacznij od **WinFormsStart**. W Eksploratorze rozwiązań otwórz `Form1.cs` w widoku **View Designer**, aby zobaczyć kontrolki. Wybierz **View Code**, aby prześledzić obsługę kliknięć. Przykładowe dane dziennika dodajesz w aplikacji podczas uruchomionej sesji.
+
 ## Szybki start dla studenta
 
 1. Kliknij zielony przycisk **Code → Download ZIP** i **rozpakuj** archiwum. Możesz też użyć [bezpośredniego pobrania ZIP](https://github.com/mgalazka84/csharp-oop-laboratorium/archive/refs/heads/main.zip).
